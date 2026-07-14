@@ -1,0 +1,17 @@
+{
+  "paper_id": "k3tc3",
+  "locale": "es",
+  "slot": "fig-04",
+  "out_path": "public\\images\\k3tc3\\es\\fig-10-4.jpg",
+  "bytes_jpg": 138617,
+  "bytes_png_source": 2452835,
+  "model": "gpt-image-1",
+  "generated_at": "2026-07-07T20:40:15.740Z",
+  "jpg_quality": 80,
+  "jpg_max_width": 1600,
+  "style_prompt": "Editorial-quality flowchart diagram, hand-drawn line work on warm off-white paper background (#F7F4ED). Two-tone palette of deep Alberta navy (#1A3A6E) for primary nodes and rust orange (#C2491A) for accents and arrows. Boxes have subtle shadows; labels in clean sans-serif; arrows are slightly curved with arrowheads. Architectural, calm, technical but human. Wide editorial aspect. No photo realism, no people, no logos, no watermarks. All text labels in English.",
+  "image_prompt": "An editorial cycle diagram on warm cream paper, deep navy line work with small rust accents. A loop of four labelled boxes connected by arrows: MISTAKE CAUGHT ON THE BOARD, then RETROSPECTIVE, then UPDATE THE HARNESS, then PUSH TO THE MAIN BRANCH, with a final arrow returning to a row of small robot tokens labelled EVERY AGENT STARTS FROM THE LATEST. To one side, a small document icon labelled AUDIT REPORT with a caption SNAPSHOT OF WHAT WORKED. Calm, architectural, legible labels. No logos, no people beyond simple tokens.",
+  "style_kind": "diagram",
+  "composed_prompt": "Architectural diagram. Hand-drawn line work, two-tone navy and rust on warm cream paper. Crisp legible labels in English. No photo realism, no people, no logos.\n\nSubject: An editorial cycle diagram on warm cream paper, deep navy line work with small rust accents. A loop of four labelled boxes connected by arrows: MISTAKE CAUGHT ON THE BOARD, then RETROSPECTIVE, then UPDATE THE HARNESS, then PUSH TO THE MAIN BRANCH, with a final arrow returning to a row of small robot tokens labelled EVERY AGENT STARTS FROM THE LATEST. To one side, a small document icon labelled AUDIT REPORT with a caption SNAPSHOT OF WHAT WORKED. Calm, architectural, legible labels. No logos, no people beyond simple tokens.\n\nThe diagram must clearly communicate the structure described. Use crisp legible labels. No watermarks. No photo realism. Architectural diagram aesthetic.",
+  "conditioned_on": "public\\images\\k3tc3\\en\\fig-10-4.source.png"
+}

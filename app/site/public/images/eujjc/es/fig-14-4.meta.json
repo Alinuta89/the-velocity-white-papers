@@ -1,0 +1,17 @@
+{
+  "paper_id": "eujjc",
+  "locale": "es",
+  "slot": "fig-04",
+  "out_path": "public\\images\\eujjc\\es\\fig-14-4.jpg",
+  "bytes_jpg": 209851,
+  "bytes_png_source": 2200358,
+  "model": "gpt-image-1",
+  "generated_at": "2026-07-07T21:17:20.863Z",
+  "jpg_quality": 80,
+  "jpg_max_width": 1600,
+  "style_prompt": "Editorial-quality flowchart diagram, hand-drawn line work on warm off-white paper background (#F7F4ED). Two-tone palette of deep Alberta navy (#1A3A6E) for primary nodes and rust orange (#C2491A) for accents and arrows. Boxes have subtle shadows; labels in clean sans-serif; arrows are slightly curved with arrowheads. Architectural, calm, technical but human. Wide editorial aspect. No photo realism, no people, no logos, no watermarks. All text labels in English.",
+  "image_prompt": "An editorial diagram on warm cream paper, deep navy line work with small rust accents, arranged in two horizontal zones. The LOWER zone is a dense, teeming field of many tiny uniform tokens, small plants, leaves, worms, and scattered dots suggesting soil microbes, none individually labelled, captioned GROUND-LEVEL PROCESSES. The UPPER zone shows a small panel of three simple aggregate gauges labelled SYSTEM HEALTH, with a single simple observer token reading the panel, captioned META LEVEL. A thin dashed line separates the zones, with a few summary arrows rising from the field to the gauges. A small caption below reads MANAGE THE SYSTEM, NOT THE ORGANISM. Calm, architectural, legible labels. No logos, no people beyond a simple token.",
+  "style_kind": "diagram",
+  "composed_prompt": "Architectural diagram. Hand-drawn line work, two-tone navy and rust on warm cream paper. Crisp legible labels in English. No photo realism, no people, no logos.\n\nSubject: An editorial diagram on warm cream paper, deep navy line work with small rust accents, arranged in two horizontal zones. The LOWER zone is a dense, teeming field of many tiny uniform tokens, small plants, leaves, worms, and scattered dots suggesting soil microbes, none individually labelled, captioned GROUND-LEVEL PROCESSES. The UPPER zone shows a small panel of three simple aggregate gauges labelled SYSTEM HEALTH, with a single simple observer token reading the panel, captioned META LEVEL. A thin dashed line separates the zones, with a few summary arrows rising from the field to the gauges. A small caption below reads MANAGE THE SYSTEM, NOT THE ORGANISM. Calm, architectural, legible labels. No logos, no people beyond a simple token.\n\nThe diagram must clearly communicate the structure described. Use crisp legible labels. No watermarks. No photo realism. Architectural diagram aesthetic.",
+  "conditioned_on": "public\\images\\eujjc\\en\\fig-14-4.source.png"
+}

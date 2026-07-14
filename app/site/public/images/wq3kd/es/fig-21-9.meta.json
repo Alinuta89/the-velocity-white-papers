@@ -1,0 +1,17 @@
+{
+  "paper_id": "wq3kd",
+  "locale": "es",
+  "slot": "fig-09",
+  "out_path": "public\\images\\wq3kd\\es\\fig-21-9.jpg",
+  "bytes_jpg": 138474,
+  "bytes_png_source": 1830894,
+  "model": "gpt-image-1",
+  "generated_at": "2026-07-07T21:51:47.825Z",
+  "jpg_quality": 80,
+  "jpg_max_width": 1600,
+  "style_prompt": "Editorial-quality flowchart diagram, hand-drawn line work on warm off-white paper background (#F7F4ED). Two-tone palette of deep Alberta navy (#1A3A6E) for primary nodes and rust orange (#C2491A) for accents and arrows. Boxes have subtle shadows; labels in clean sans-serif; arrows are slightly curved with arrowheads. Architectural, calm, technical but human. Wide editorial aspect. No photo realism, no people, no logos, no watermarks. All text labels in English.",
+  "image_prompt": "A flowchart: three input boxes on the left labelled Source clause, Best peer matches, What to look for, with arrows merging into a box labelled AI fills a fixed template, producing a structured card on the right with clearly labelled fields: verdict, severity, key words, best example, comparison, suggestion, confidence.",
+  "style_kind": "diagram",
+  "composed_prompt": "Architectural diagram. Hand-drawn line work, two-tone navy and rust on warm cream paper. Crisp legible labels in English. No photo realism, no people, no logos.\n\nSubject: A flowchart: three input boxes on the left labelled Source clause, Best peer matches, What to look for, with arrows merging into a box labelled AI fills a fixed template, producing a structured card on the right with clearly labelled fields: verdict, severity, key words, best example, comparison, suggestion, confidence.\n\nThe diagram must clearly communicate the structure described. Use crisp legible labels. No watermarks. No photo realism. Architectural diagram aesthetic.",
+  "conditioned_on": "public\\images\\wq3kd\\en\\fig-21-9.source.png"
+}

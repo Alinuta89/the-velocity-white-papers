@@ -1,0 +1,17 @@
+{
+  "paper_id": "k3tc3",
+  "locale": "es",
+  "slot": "fig-06",
+  "out_path": "public\\images\\k3tc3\\es\\fig-10-6.jpg",
+  "bytes_jpg": 215995,
+  "bytes_png_source": 2742775,
+  "model": "gpt-image-1",
+  "generated_at": "2026-07-07T20:42:25.238Z",
+  "jpg_quality": 80,
+  "jpg_max_width": 1600,
+  "style_prompt": "Editorial-quality flowchart diagram, hand-drawn line work on warm off-white paper background (#F7F4ED). Two-tone palette of deep Alberta navy (#1A3A6E) for primary nodes and rust orange (#C2491A) for accents and arrows. Boxes have subtle shadows; labels in clean sans-serif; arrows are slightly curved with arrowheads. Architectural, calm, technical but human. Wide editorial aspect. No photo realism, no people, no logos, no watermarks. All text labels in English.",
+  "image_prompt": "An editorial diagram on warm cream paper, deep navy line work with small rust accents. Three labelled pillars stand side by side supporting a single horizontal lintel labelled AI FACTORY. Left pillar labelled PRONGHORN, captioned REQUIREMENTS, STANDARDS, ARCHITECTURE. Centre pillar labelled NEXUS, captioned THE ENVIRONMENT AGENTS WORK IN. Right pillar labelled VELOCITY, captioned MEASUREMENT AND ORCHESTRATION. A thin rust line labelled SERVER-SENT EVENTS connects the NEXUS pillar to the VELOCITY pillar. Calm, architectural, legible labels. No logos, no people.",
+  "style_kind": "diagram",
+  "composed_prompt": "Architectural diagram. Hand-drawn line work, two-tone navy and rust on warm cream paper. Crisp legible labels in English. No photo realism, no people, no logos.\n\nSubject: An editorial diagram on warm cream paper, deep navy line work with small rust accents. Three labelled pillars stand side by side supporting a single horizontal lintel labelled AI FACTORY. Left pillar labelled PRONGHORN, captioned REQUIREMENTS, STANDARDS, ARCHITECTURE. Centre pillar labelled NEXUS, captioned THE ENVIRONMENT AGENTS WORK IN. Right pillar labelled VELOCITY, captioned MEASUREMENT AND ORCHESTRATION. A thin rust line labelled SERVER-SENT EVENTS connects the NEXUS pillar to the VELOCITY pillar. Calm, architectural, legible labels. No logos, no people.\n\nThe diagram must clearly communicate the structure described. Use crisp legible labels. No watermarks. No photo realism. Architectural diagram aesthetic.",
+  "conditioned_on": "public\\images\\k3tc3\\en\\fig-10-6.source.png"
+}
